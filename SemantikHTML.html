@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Üniversitem</title>
+     <!--Semantik HTML Etiketleri-->
+    <!-- Semantik HTML Etiketleri, web sayfalarının yapısını ve içeriğini daha anlamlı hale getirmek için kullanılır. Bu etiketler, tarayıcılar ve arama motorları tarafından daha iyi anlaşılabilir ve erişilebilirlik açısından önemlidir. -->
+    <!-- <header> : Sayfanın başlık bölümünü temsil eder. Genellikle logo, navigasyon menüsü ve başlık içerir. -->  
+    <!-- <nav> : Sayfanın navigasyon bölümünü temsil eder. Genellikle menü ve bağlantılar içerir. -->
+    <!-- <main> : Sayfanın ana içeriğini temsil eder. Genellikle sayfanın en önemli içeriği burada bulunur. -->
+    <!-- <section> : Sayfanın belirli bir bölümünü temsil eder. Genellikle başlık ve içerik içerir. -->
+    <!-- <article> : Sayfanın bağımsız bir içeriğini temsil eder. Genellikle blog yazıları, haber makaleleri ve forum gönderileri gibi içerikler için kullanılır. -->
+    <!-- <aside> : Sayfanın yan içeriğini temsil eder. Genellikle reklamlar, yan menüler ve ek bilgiler için kullanılır. -->
+    <!-- <footer> : Sayfanın altbilgi bölümünü temsil eder. Genellikle telif hakkı bilgisi, iletişim bilgileri ve sosyal medya bağlantıları içerir. -->
+    <!--<details>	Özet için detay bilgisi tanımlar.<figcaption>	<figure> etiketi için başlık belirtir.-->
+    <!--<figure>	İçeriğin şekil, fotoğraf, şema olduğunu belirtir.-->
+    <!-- <mark>	İçeriğin vurgulanmış, işaretlenmiş olduğunu belirtir. -->
+    <!--<summary>	<details> etiketi için özet/başlık tanımlar.-->
+    <!-- <time>	İçeriğin tarih/saat olduğunu belirtir.-->
+
+</head>
+
+<body>
+
+    <!-- HEADER: Sayfanın üst bölümünü temsil eder. -->
+    <header>
+        <h1>İstanbul Üniversitesi</h1>
+        <p>Eğitim, Bilim ve Teknoloji</p>
+    </header>
+
+    <!-- NAV: Sayfa içindeki gezinme bağlantılarını içerir. -->
+    <nav>
+        <a href="#anasayfa">Ana Sayfa</a> |
+        <a href="#duyurular">Duyurular</a> |
+        <a href="#etkinlik">Etkinlikler</a> |
+        <a href="#iletisim">İletişim</a>
+    </nav>
+
+    <!-- MAIN: Sayfanın ana içeriğini kapsar. -->
+    <main id="anasayfa">
+
+        <!-- SECTION: Birbiriyle ilişkili içerikleri gruplandırır. -->
+        <section id="duyurular">
+            <h2>Üniversite Duyuruları</h2>
+
+            <!-- ARTICLE: Bağımsız bir duyuru içeriği oluşturur. -->
+            <article>
+                <h3>Web Teknolojileri Eğitimi</h3>
+
+                <p>
+                    Web Teknolojileri dersinde
+                    <mark>Semantik HTML etiketleri</mark>
+                    konusu işlenecektir.
+                </p>
+
+                <!-- TIME: Tarih veya saat bilgisini belirtir. -->
+                <p>
+                    Duyuru tarihi:
+                    <time datetime="2026-10-11">11 Ekim 2026</time>
+                </p>
+
+                <!-- DETAILS: Açılıp kapanabilen ek bilgi alanı oluşturur. -->
+                <details>
+                    <!-- SUMMARY: DETAILS alanının görünen başlığıdır. -->
+                    <summary>Ders hakkında ayrıntılı bilgi</summary>
+
+                    <p>
+                        Derste header, nav, main, section,
+                        article, aside ve footer etiketleri
+                        örneklerle anlatılacaktır.
+                    </p>
+                </details>
+            </article>
+        </section>
+
+        <!-- SECTION: Etkinlikler için ayrı bir bölüm oluşturur. -->
+        <section id="etkinlik">
+            <h2>Üniversite Etkinlikleri</h2>
+
+            <!-- ARTICLE: Bağımsız bir etkinlik içeriğidir. -->
+            <article>
+                <h3>Web Tasarımı Semineri</h3>
+
+                <p>
+                    Üniversitemizde web tasarımı hakkında
+                    bir seminer düzenlenecektir.
+                </p>
+
+                <p>
+                    Etkinlik tarihi:
+                    <time datetime="2026-10-20T14:00">
+                        20 Ekim 2026, saat 14.00
+                    </time>
+                </p>
+
+                <!-- FIGURE: Fotoğraf veya görsel gibi içeriği gruplandırır. -->
+                <figure>
+                    <img
+                        src="seminer.jpg"
+                        alt="Web tasarımı seminerinden bir görüntü"
+                        width="300"
+                    >
+
+                    <!-- FIGCAPTION: Görselin açıklamasını belirtir. -->
+                    <figcaption>
+                        Web tasarımı seminerinden bir görüntü.
+                    </figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <!-- ASIDE: Ana içeriği destekleyen ek bilgiler sunar. -->
+        <aside>
+            <h2>Önemli Hatırlatma</h2>
+            <p>
+                Öğrenciler ders materyallerini ve
+                güncel duyuruları takip etmelidir.
+            </p>
+        </aside>
+
+    </main>
+
+    <!-- FOOTER: Sayfanın alt bilgi bölümünü oluşturur. -->
+    <footer id="iletisim">
+        <h2>İletişim</h2>
+        <p>E-posta: gedik@universite.edu.tr</p>
+        <p>2026 İstanbul Üniversitesi</p>
+    </footer>
+
+</body>
+</html>
