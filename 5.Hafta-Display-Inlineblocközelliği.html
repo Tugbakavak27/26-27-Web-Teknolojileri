@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display - Inline Block Özelliği</title>
+</head>
+<body>
+    <!--Display- Inline Block Örneği
+Display Özelliği: Bir HTML elemanının nasıl görüntüleneceğini belirler.
+    inline-block: Elemanları satır içinde blok olarak görüntüler. Yani, yan yana dizilirler ancak blok özelliklerine sahiptirler (genişlik, yükseklik ayarlanabilir).
+    display: inline-block; kullanarak elemanlar yan yana dizilir ve genişlik/yükseklik ayarlanabilir hale gelir.
+    block: Elemanları blok olarak görüntüler. Yani, her eleman yeni bir satırda başlar ve genişlik/yükseklik ayarlanabilir.
+ inline: Elemanları satır içinde görüntüler. Yani, yan yana dizilirler ancak genişlik/yükseklik ayarlanamaz.
+
+-->
+
+ <div>
+    <h2>Display - Inline Block Özelliği</h2>
+    <p style="display: block;">Lorem, ipsum dolor.</p>
+    <a href="#" style="display: block;"></a>
+ </div>
+<div style="display:flex; justify-content:center; align-items:center; margin-top:20px;">
+    <div style="width:150px; height:100px; background-color:lightcoral; border:2px solid black; margin:10px; padding:15px; display:inline-block;">
+        <h3>Inline-Block Kutu 1</h3>
+        <p>Bu bir inline-block kutusudur.</p>
+    </div>
+
+    <div style="width:150px; height:100px; background-color:lightseagreen; border:2px solid black; margin:10px; padding:15px; display:inline-block;">
+        <h3>Inline-Block Kutu 2</h3>
+        <p>Bu da başka bir inline-block kutusudur.</p>
+    </div>
+
+</body>
+</html>
