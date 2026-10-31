@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Ekleme</title>
+</head>
+<body>
+    <h1>Form Örnekleri</h1>
+    <p>Formlar, kullanıcıların web sayfalarıyla etkileşimde bulunmasını sağlayan HTML öğeleridir. Formlar, kullanıcıdan veri toplamak, arama yapmak, kayıt olmak veya giriş yapmak gibi işlemleri gerçekleştirmek için kullanılır. Formlar, çeşitli input türleri, butonlar ve diğer form öğeleri ile birlikte kullanılarak kullanıcıların veri girişi yapmasını sağlar.</p>
+    <p>Formlar, kullanıcıların web sayfalarıyla etkileşimde bulunmasını sağlayan HTML öğeleridir. Formlar, kullanıcıdan veri toplamak, arama yapmak, kayıt olmak veya giriş yapmak gibi işlemleri gerçekleştirmek için kullanılır. Formlar, çeşitli input türleri, butonlar ve diğer form öğeleri ile birlikte kullanılarak kullanıcıların veri girişi yapmasını sağlar.</p>    
+
+<form>
+    <input type="text" placeholder="Kullanıcı Adı">
+    <br><br>
+    <input type="password" placeholder="Şifreniz">
+    <br><br>
+    <input type="email" placeholder="Email Adres">
+    <br><br>
+
+    Okudum, Onaylıyorum<input type="checkbox" id="Kitapcheckbox" name="Kitapcheck">
+    <br>
+    <input type="radio" id="erkek" name="cinsiyet" value="erkek">
+    <label for="erkek">Erkek</label>
+    <br>
+<input type="radio" id="kadin" name="cinsiyet" checked="true" value="kadin">
+    <label for="kadin">Kadın</label> 
+    <br><br>   
+    <input type="file" id="dosyaSec" name="dosyaSec">
+    <br><br>
+    <textarea name="mesajInput" id="mesajAlani" cols="70" rows="10"></textarea>
+    <br>İçecekler<br>
+    <select>
+        SEÇ<option>Çay</option>
+        <option>Kahve</option>
+        <option>Su</option>
+        <option>Meyve Suyu</option>
+    </select>
+    <input type="submit" value="Giriş Yap">
+    <input type="reset" value="Temizle">
+</form>
+
+
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Width / Height / Margin / Padding</title>
+<style>
+ .box1 {
+        width: 50%; /* Genişlik tarayıcının %50'si */
+        height: 200px; /* Yükseklik 200 piksel */
+        background-color: lightblue;
+        border: 2px solid black;
+        margin: 10px;
+        padding: 15px;
+    }
+</style>
+    /* Margin ve Padding Örnekleri */
+    /* Margin: Bir elemanın dış kenarı ile çevresindeki diğer elemanlar arasındaki boşluktur.
+       Padding: Bir elemanın iç kenarı ile içeriği arasındaki boşluktur.
+        margin ve padding değerleri piksel (px), yüzde (%), em gibi birimlerle belirlenebilir.
+        margin top, right, bottom, left şeklinde ayrı ayrı da ayarlanabilir.
+        padding top, right, bottom, left şeklinde ayrı ayrı da ayarlanabilir.
+        top=üst, right=sağ, bottom=alt, left=sol
+    
+       */
+
+    .box3 {
+        margin: 30px; /* Dış boşluk */
+        padding: 20px; /* İç boşluk */
+    }
+
+    .box4 {
+        padding: 20px 40px 20px 40px; /* Sırasıyla üst, sağ, alt, sol iç boşluk */
+        background-color: lightskyblue;
+    }
+
+</style>
+</head>
+<body>
+<!--Width ve Height Özellikleri Örneği-->
+
+<div class="box1">
+    <h2>Width ve Height Özellikleri</h2>
+    <p>Bu kutunun genişliği Tarayıcınızın yarısını kaplamasını sağlar</p>
+    <p>Lorem ipsum dolor sit amet.</p>
+</div>
+<!-- Margin ve Padding Özellikleri Örneği-->
+    <div class="box3" style="background-color:lightgray; border:2px solid black;">
+        <h2>Margin ve Padding Özellikleri</h2>
+        <p>Bu kutunun etrafında 30px dış boşluk (margin) ve içinde 20px iç boşluk (padding) vardır.</p>
+    </div>
+    <h4>Lorem ipsum dolor sit amet.</h4>
+<!--Padding Kullanımı örneği-->
+<div class="box4">
+    <h2>Padding Özelliği</h2>
+    <p>Bu kutunun içinde üstte ve altta 20px, sağda ve solda 40px iç boşluk (padding) vardır.</p>
+</div>
+
+</body>
+</html>
