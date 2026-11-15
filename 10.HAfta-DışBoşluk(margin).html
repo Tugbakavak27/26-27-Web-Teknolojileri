@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Margin Kullanımı</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: bisque;
+        }
+        .disbosluk {
+            background-color: lightblue;
+            border: 2px solid black; /* Kenar çizgisi */
+            width: 300px; /* Genişlik */
+            margin: auto; /* Ortalamak için */
+            margin: 20px 40px 20px 50px; /* Dış boşluk */
+            /* Dış boşluk değerlerini değiştirmek için aşağıdaki özellikleri kullanabilirsiniz */
+            margin-top: 10px; /* Üst dış boşluk */
+            margin-right: 15px; /* Sağ dış boşluk */
+            margin-bottom: 20px; /* Alt dış boşluk */
+            margin-left: 25px; /* Sol dış boşluk */
+        }
+    </style>
+
+</head>
+<body>
+    <div class="disbosluk">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+    </div>
+    <div style="background-color: lightgreen; border: 2px solid black; width: 300px; margin: auto; margin: 40px 20px 30px 10px;">
+        Alttaki div, üstteki div ile aynı sınıfa sahip olmasına rağmen farklı margin değerleri ile ayarlanmıştır.
+    </div>
+</body>
+</html>
