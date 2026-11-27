@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metinlerde CSS Kullanımı</title>
+    <style>
+        #metin {
+            color: blue; /* Metin rengi */
+            font-size: 18px; /* Metin boyutu */
+            font-family: Arial, sans-serif; /* Yazı tipi */
+            text-align: center; /* Metin hizalaması ortalanır */ 
+            /* text-align: left; /* Metin hizalaması sola */
+            /* text-align: right; /* Metin hizalaması sağa */
+            /* text-align: justify; /* Metin hizalaması iki yana yaslanır */
+
+            line-height: 1.5; /* Satır yüksekliği boşluk oluşturur */
+            text-decoration: underline; /* Metin dekorasyonu */
+            text-transform: uppercase; /* Metin dönüşümü hepsi büyük harf yapar */
+            /* text transform : capitalize; /* Metin dönüşümü ilk harf büyük yapar */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Metin gölgesi */
+            text-indent: 30px; /* Metin girintisi */
+            letter-spacing: 2px; /* Harf aralığı */
+            word-spacing: 4px; /* Kelime aralığı */
+            direction: rtl; /* Metin yönü sağdan sola */
+
+        }
+        .baglanti {
+            color: red; /* Bağlantı rengi */
+            text-decoration: none; /* Bağlantı dekorasyonu */
+            /* text-decoration: overline; /* Bağlantı dekorasyonu üstü çizili */
+            /* text-decoration: line-through; /* Bağlantı dekorasyonu üstü çizili */   
+            font-weight: bold; /* Bağlantı kalınlığı */
+            font-size: 20px; /* Bağlantı boyutu */
+            font-family: 'Courier New', Courier, monospace; /* Bağlantı yazı tipi */
+            text-transform: lowercase; /* Bağlantı dönüşümü hepsi küçük harf yapar */
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5); /* Bağlantı gölgesi */
+        }
+
+    </style>
+</head>
+<body>
+    <p id="metin">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.   
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorum velit dolorem ex laudantium cupiditate voluptas voluptatum non delectus voluptatibus commodi sit doloribus atque distinctio, debitis laboriosam facilis mollitia magni aperiam!
+        Doloribus saepe rerum, aspernatur deleniti odio quae reiciendis magnam, cum neque maiores sapiente aut eveniet accusantium sequi minima reprehenderit. Sint deserunt optio, sed laboriosam quisquam fugiat molestias doloribus ducimus esse?
+        Accusamus, eos eligendi fuga aspernatur saepe voluptatibus beatae consequatur officia deserunt voluptatum est. Quis harum error provident facere minima ipsum distinctio est autem sunt molestias ullam, nihil reiciendis ab odit.
+    </p>
+    <p>
+        <a href="#" target="_blank" class="baglanti">Bağlantı metni</a>
+    </p>
+    
+</body>
+</html>

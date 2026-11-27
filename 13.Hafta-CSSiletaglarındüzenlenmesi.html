@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Block-Level ve Inline Elemanlar</title>
+
+    <style>
+        /* Block-Level elemanlar */
+        div, p, h2 {
+            background-color: lightblue;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        /* Inline elemanlar */
+        span {
+            background-color: yellow;
+        }
+
+        strong {
+            color: red;
+        }
+
+        a {
+            color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Block-Level ve Inline Elemanlar Hakkında Bilgi -->
+    <p>
+        HTML'de elemanlar iki ana kategoriye ayrılır: Block-Level ve Inline Elemanlar.
+        Block-Level elemanlar, her birinin kendine ait bir satırı olduğu ve diğer elemanları altına inmeye zorlayan elemanlardır.
+        Inline Elemanlar ise, sadece içerikleri için gerekli olan ve diğer elemanlarla aynı satırda yer alan elemanlardır.
+    </p>
+    <!--Özellik	Block-Level	Inline
+Yerleşim	Yeni satırdan başlar.	Aynı satırda devam eder.
+Genişlik	Varsayılan olarak kullanılabilir alanı kaplar.	İçerik kadar yer kaplar.
+Yan yana kullanım	Normal akışta alt alta gelir.	Yan yana gelebilir.
+Örnekler	div, p, h1, h2	span, a, strong, em
+-->
+
+    <h1>HTML Elemanlarının Görünümü</h1>
+
+    <!-- BLOCK-LEVEL ELEMANLAR -->
+
+    <h2>Block-Level Elemanlar</h2>
+
+    <div>Bu bir DIV etiketidir.</div>
+
+    <p>Bu bir P etiketidir.</p>
+
+    <h2>Bu bir H2 etiketidir.</h2>
+
+    <div>
+        Birinci DIV elemanı
+    </div>
+
+    <div>
+        İkinci DIV elemanı
+    </div>
+
+
+    <!-- INLINE ELEMANLAR -->
+
+    <h2>Inline Elemanlar</h2>
+
+    <p>
+        Bu bir <span>SPAN etiketidir</span>.
+        Bu bir <strong>STRONG etiketidir</strong>.
+        Bu bir <a href="#">LINK etiketidir</a>.
+    </p>
+
+    <p>
+        HTML öğrenmek
+        <span>oldukça kolaydır</span>
+        ve eğlencelidir.
+    </p>
+
+</body>
+</html>

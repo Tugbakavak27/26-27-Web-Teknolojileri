@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linklerde CSS Kullanımı</title>
+</head>
+<style>
+    .astil:link {
+        color: rgb(182, 31, 199);
+        background-color: rgb(196, 218, 173);
+        text-decoration: underline;
+        font-size: 20px;
+    } /* Bağlantı metni tıklanmamışsa uygulanacak stil */
+    .astil:visited {
+        color: rgb(31, 182, 199);
+        background-color: rgb(255, 255, 255);
+        text-decoration: none;
+        font-size: 40px;
+    } /* Bağlantı metni tıklanmışsa uygulanacak stil */
+    .astil:hover {
+        color: rgb(31, 182, 199);
+        background-color: rgb(255, 255, 255);
+        border: 2px solid rgb(182, 31, 199);
+        text-decoration: underline;
+        font-size: 50px;
+
+    } /* Bağlantı metni üzerine gelindiğinde uygulanacak stil */
+    .astil:active {
+        color: rgb(31, 199, 48);
+        background-color: rgb(141, 131, 131);
+        text-decoration: none;
+        font-size: 20px;
+    } /* Bağlantı metni tıklanırken uygulanacak stil */
+
+</style>
+<body>
+    <p> 
+        <a href="#ziyaret" class="astil">Bağlantı Metni</a>
+    </p>
+</body>
+</html>
