@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pozisyonların CSS ile Düzenlenmesi</title>
+    <!--Tüm HTML etiketleri, aksi belirtilmedikçe "position:static" değerine sahiptir-->
+    <style>
+        .statik{
+            background-color: yellow;
+            /*sayfanın doğal akışına göre pozisyonlandırılır
+            Mesela block elementler için alt alta dizilir */
+            position: static;
+            /* böyle bir pozisyonlandırma yapıldığında top, bottom, left, right gibi özellikler çalışmaz */
+            top: 300px;
+           }
+
+        .relative{
+            background-color: rgb(118, 144, 148);
+            /*width ve height değerleri ile boyutlandırılabilir */
+            /* width berilmediği için divin boyutu içindeki yazıya göre belirlenir 
+            relative pozisyon vererek left, right, top, bottom gibi özelliklerle konumlandırılabilir */
+            position: relative;
+            /* böyle bir pozisyonlandırma yapıldığında top, bottom, left, right gibi özellikler çalışır */
+            /*Not: relative pozisyonlandırma yapıldığında elementin doğal akıştaki konumu korunur ve elementin konumu bu noktadan itibaren değiştirilir */
+            
+            /*Left ile right - Top ile bottom aynı anda verilmemeli */
+            left : 50px;
+            top : 60px;
+           }
+        
+        .fix{
+            /*Sayfa sabitlenen (fixed) pozisyonlandırılır */
+            position: fixed;
+            /*Fixed pozisyonlandırma yapıldığında element sayfanın sabit bir konumuna yerleştirilir ve scroll edildiğinde de aynı konumda kalır */
+            right: 30px;
+            bottom:20px;
+            background-color: lightsalmon;
+        }
+
+        .kesin{
+            /*Absolute pozisyonlandırma yapıldığında elementin konumu, en yakın üst elemanın konumuna göre belirlenir */
+            position: absolute;
+            /*Absolute pozisyonlandırma içiçe elemanlar için kullanılır */
+            right: 0px;
+            width: 200px;
+            height: 100px;
+            background-color: rgb(79, 16, 180);
+        }
+        .ustEleman{
+            /*Absolute pozisyonlandırma yapıldığında elementin konumu, en yakın üst elemanın konumuna göre belirlenir */
+            position: relative;
+            top: 100px;
+            width: 400px;
+            height: 300px;
+            background-color: lightblue;
+        }
+    </style>
+</head>
+<body>
+    <div class="statik">Pozisyonu: static</div>
+    <div class="relative">Pozisyonu: relative</div>
+    <div class="fix">Pozisyonu: fixed</div>
+
+
+    <div class="ustEleman">
+        <div class="kesin">Pozisyonu: absolute</div>
+    </div>
+</body>
+</html>

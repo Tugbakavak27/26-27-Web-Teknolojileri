@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Tablo Özellikleri</title>
+    <style>    
+    /*CSS'te Tablo Özellikleri Kullanımı*/
+
+    table {
+        font-family: Arial, sans-serif;
+        width: 100%; /* Tablo genişliği %100 */
+    }
+    table, th, td{
+        font-family: Arial, sans-serif;
+        border-collapse: collapse; /* Tablo hücre kenarlıklarının birleşik görünmesini sağlar */
+        border: 2px solid #000000; /* Tablo kenarlığı-kalınlık-tipi-rengi */ 
+
+
+    }
+
+    #customers th{
+      
+        background-color: #28a745; /* Başlık hücresi arka plan rengi */
+        color: white; /* Başlık hücresi metin rengi */
+    }
+    #customers tr:nth-child(even){
+        background-color: #8ee2b8; /* Çift satır arka plan rengi */
+    }
+    #customers tr:nth-child(odd){
+        background-color: #d4f7e1; /* Tek satır arka plan rengi */
+    }
+    #customers tr:hover{
+        background-color: #ffa500; /* Üzerine gelince arka plan rengi */
+    }
+    </style>
+</head>
+<body>
+    <!--CSS'te Tablo Özellikleri Kullanımı-->
+
+    <table id="customers">
+  <tr>
+    <th>Company</th>
+    <th>Contact</th>
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Berglunds snabbköp</td>
+    <td>Christina Berglund</td>
+    <td>Sweden</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td>
+    <td>Mexico</td>
+  </tr>
+  <tr>
+    <td>Ernst Handel</td>
+    <td>Roland Mendel</td>
+    <td>Austria</td>
+  </tr>
+  <tr>
+    <td>Island Trading</td>
+    <td>Helen Bennett</td>
+    <td>UK</td>
+  </tr>
+  <tr>
+    <td>Königlich Essen</td>
+    <td>Philip Cramer</td>
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Laughing Bacchus Winecellars</td>
+    <td>Yoshi Tannamuri</td>
+    <td>Canada</td>
+  </tr>
+  <tr>
+    <td>Magazzini Alimentari Riuniti</td>
+    <td>Giovanni Rovelli</td>
+    <td>Italy</td>
+  </tr>
+  <tr>
+    <td>North/South</td>
+    <td>Simon Crowther</td>
+    <td>UK</td>
+  </tr>
+  <tr>
+    <td>Paris spécialités</td>
+    <td>Marie Bertrand</td>
+    <td>France</td>
+  </tr>
+</table>
+</body>
+</html>

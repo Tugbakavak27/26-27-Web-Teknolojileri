@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dikey Menü</title>
+    <style>
+
+/*CSS NAV BAR -Vertical Menu*/
+ul {
+    list-style-type: none; /* Madde işaretlerini kaldırır */
+    width: 30%; /* Menü genişliği */
+    
+
+}
+ul li {
+    padding: 10px; /* Liste öğeleri arasındaki boşluk */
+    background-color: rgb(0, 0, 0); /* Menü arka plan rengi */
+    padding: 4px; /* Liste öğelerine iç boşluk ekler */
+    margin-left: -30px; /* Menü sol kenar boşluğu */
+}
+ul li:hover {
+    background-color:rgb(73, 73, 73) ; /* Üzerine gelince arka plan rengini değiştirir */
+    transition: 0.5s; /* Geçiş efekti süresi */
+}
+ul li a {
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+    color: rgb(255, 255, 255); /* Metin rengini siyah yapar */
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+
+
+}
+i{
+    padding: 20px ; /* İkon ile metin arasına boşluk ekler */
+    font-size: 30px; /* İkon boyutu */
+    color: yellow; /* İkon rengi */
+
+}
+/* İlk liste öğesinin arka plan rengini değiştirir 
+ul li:nth-child(1){
+    background-color: #28a745;
+}*/
+
+    </style>
+</head>
+<body>
+    <!--CSS NAV BAR -Vertical Menu-->
+
+<ul>
+    <li><a href="#"><i class="fa-solid fa-house"></i>Ana Sayfa</a></li>
+    <li><a href="#"><i class="fa-solid fa-clipboard-list"></i>Menü</a></li>
+    <li><a href="#"><i class="fa-solid fa-tags"></i>Kampanyalar</a></li>
+    <li><a href="#"><i class="fa-solid fa-bullhorn"></i>Bizimle İletişime Geç</a></li>
+</ul>
+</body>
+</html>

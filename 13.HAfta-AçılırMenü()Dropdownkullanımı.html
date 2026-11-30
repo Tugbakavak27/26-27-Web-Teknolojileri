@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+/* AÇILIR (DROPDOWN MENU) Kullanımı */
+#drop-li {
+    position: relative; /* Açılır menünün konumlandırılması için gerekli */
+}
+
+/* Açılan kutu */
+.drop-content {
+    display: none;              /* Başlangıçta gizli */
+    position: absolute;         /* Üst üste binme için */
+    top: 100%;                  /* Menü butonunun hemen altı */
+    left: 0;                    /* Sola hizala */
+    background-color: #000;     /* Siyah arka plan */
+    padding: 0;
+    margin: 0;
+    border: 1px solid #444;     /* İnce çerçeve (isteğe bağlı) */
+    z-index: 1;
+}
+
+/* Üzerine gelince aç */
+#drop-li:hover .drop-content {
+    display: block;
+}
+
+/* İçteki liste sadece dropdown için geçerli */
+.drop-content ul {
+    list-style: none;   /* Noktaları kaldır */
+    margin: 0;
+    padding: 0;
+    width: 200px;       /* Açılır menü genişliği – istersen değiştir */
+}
+
+
+/* Kampanya satırları */
+.drop-content li {
+    display: block;         /* Tüm satırı kaplasın */
+    width: 100%;            /* Satırın tamamını kapla */
+    box-sizing: border-box; /* Padding dahil hesaplansın */
+    padding: 8px 12px;
+    margin: 0;              /* Dış boşluk yok */
+    color: #ffffff;         /* Yazı beyaz */
+    cursor: pointer;
+}
+/* Üzerine gelince kırmızı zemin + beyaz yazı */
+.drop-content li:hover {
+    background-color: red;
+    color: #ffffff;
+}
+    </style>
+
+</head>
+<body>
+    <!--AÇILIR (DROPDOWN MENU) Kullanımı-->
+    <li id="drop-li">
+        <a href="#"></i>Kampanyalar</a>
+        <div class="drop-content">
+                <ul>
+                <li style="display: block;">Kampanya 1</li>
+                <li style="display: block;">Kampanya 2</li>
+                <li style="display: block;">Kampanya 3</li>
+                <li style="display: block;">Kampanya 3</li>
+                </ul>
+        </div>
+    </li>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z-Index Kullanımı</title>
+    <style>
+            /*Z-Index Kullanımı (Resim eklemesiyle)*/
+.hero {
+    position: relative;          /* İçindeki elemanları konumlandırmak için gerekli */
+    width: 100%;                 /* Sayfanın tamamı kadar genişlik */
+    height: 100vh;               /* Ekranın tamamı kadar yükseklik */
+    overflow: hidden;            /* Taşan kısımlar görünmesin */
+}
+
+/* Arka plandaki resim */
+.hero img {
+    position: absolute;          /* Üst-üste bindirmek için */
+    top: 0;
+    left: 0;
+    width: 100%;                 /* Tam genişlik */
+    height: 100%;                /* Tam yükseklik */
+    object-fit: cover;           /* Resmi kırparak alanı doldurur, bozulma olmaz */
+    z-index: -1;                 /* EN ARKAYA gönderiyoruz */
+    filter: brightness(0.6);     /* (İsteğe bağlı) resmi biraz karart, yazı daha net dursun */
+}
+
+/* Üstteki yazı */
+.hero-text {
+    position: relative;          /* Z-index çalışsın diye */
+    z-index: 1;                  /* Resmin üstünde */
+    color: #ffffff;
+    text-align: center;
+    top: 50%;                    /* Dikeyde ortalamak için */
+    transform: translateY(-50%); /* Tam ortasına çek */
+    font-family: Arial, sans-serif;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 20px;
+}
+    </style>
+</head>
+<body>
+    <!--Z-Index Kullanımı (Resim eklemesiyle)-->
+    <div class="hero">
+    <img src="image/optimus.png" alt="Optimus bulunamadı">
+    <div class="hero-text">
+        <h1>WEB TASARIMA HOŞ GELDİNİZ</h1>
+        <p>Bu yazı Optimus resminin ÜSTÜNDE, z-index ile konumlandırıldı.</p>
+    </div>
+</div>
+</body>
+</html>
